@@ -3,7 +3,7 @@
 // sub-apps (/summer-bar/, /otakuchore/, …) that each have their OWN service worker.
 // To avoid interfering with them, this handler ONLY touches the hub's own files and
 // passes everything else straight through to the network / the app's own SW.
-const CACHE = 'neeksha-hub-v2';
+const CACHE = 'neeksha-hub-v3';
 const ASSETS = [
   './', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
